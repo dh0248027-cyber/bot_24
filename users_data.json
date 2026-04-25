@@ -1,0 +1,143 @@
+{
+  "6265502445": {
+    "id": "6265502445",
+    "name": "динар",
+    "username": "nehunya",
+    "phone": "",
+    "address": "Дзержинского, дзержинского 10",
+    "bonus": 50,
+    "orders": [
+      {
+        "id": 1,
+        "product": "Тандыр-нон",
+        "quantity": 3,
+        "total": 330,
+        "status": "confirmed",
+        "date": "25.04.2026 20:38",
+        "delivery_date": "26.04.2026",
+        "delivery_status": "baking"
+      },
+      {
+        "id": 2,
+        "product": "Оби-нон",
+        "quantity": 1,
+        "total": 65,
+        "status": "confirmed",
+        "date": "25.04.2026 20:46",
+        "delivery_date": "26.04.2026",
+        "delivery_status": "baking"
+      },
+      {
+        "id": 3,
+        "product": "Каттама",
+        "quantity": 1,
+        "total": 140,
+        "original_total": 140,
+        "discount": 0,
+        "status": "confirmed",
+        "date": "25.04.2026 23:19",
+        "delivery_date": "26.04.2026",
+        "delivery_status": "preparing"
+      },
+      {
+        "id": 4,
+        "product": "Оби-нон",
+        "quantity": 1,
+        "total": 65,
+        "status": "confirmed",
+        "date": "26.04.2026 00:17",
+        "delivery_date": "27.04.2026",
+        "delivery_time": "4:00 PM",
+        "address": "Дзержинского, дзержинского 10",
+        "latitude": null,
+        "longitude": null
+      }
+    ],
+    "subscriptions": [
+      {
+        "id": 1,
+        "plan_key": "weekdays",
+        "plan_name": "🏢 Будни",
+        "bread_name": "Яглы-нон",
+        "volume": 7,
+        "price_per_delivery": 788,
+        "discount": 10,
+        "start_date": "2026-04-25T23:51:04.014712",
+        "next_delivery": "2026-04-27T23:51:04.014712",
+        "delivery_time": "4:00 PM",
+        "address": "📍 Геолокация: 58.301932, 92.371705\n🗺️ Ссылка: https://maps.google.com/?q=58.301932,92.371705",
+        "latitude": 58.301932,
+        "longitude": 92.371705,
+        "paused": false
+      },
+      {
+        "id": 2,
+        "plan_key": "monthly",
+        "plan_name": "📅 Раз в месяц",
+        "bread_name": "Каттама",
+        "volume": 3,
+        "price_per_delivery": 420,
+        "discount": 0,
+        "start_date": "2026-04-26T00:17:30.622999",
+        "next_delivery": "2026-05-26T00:17:30.622999",
+        "delivery_time": "4:00 PM",
+        "address": "Дзержинского, дзержинского 10",
+        "latitude": null,
+        "longitude": null,
+        "paused": false
+      }
+    ],
+    "joined": "25.04.2026 20:37",
+    "pending_payments": [],
+    "district": "юг",
+    "delivery_time_12": "11:00 PM",
+    "delivery_time_24": "23:00",
+    "latitude": null,
+    "longitude": null
+  },
+  "6498488872": {
+    "id": "6498488872",
+    "name": "Альфия",
+    "username": "khakimova73",
+    "phone": "",
+    "address": "",
+    "bonus": 0,
+    "orders": [
+      {
+        "id": 1,
+        "product": "Самса мясная",
+        "quantity": 2,
+        "total": 120,
+        "status": "confirmed",
+        "date": "25.04.2026 20:40",
+        "delivery_date": "26.04.2026",
+        "delivery_status": "baking"
+      },
+      {
+        "id": 2,
+        "product": "Оби-нон",
+        "quantity": 1,
+        "total": 65,
+        "status": "confirmed",
+        "date": "25.04.2026 20:41",
+        "delivery_date": "26.04.2026"
+      },
+      {
+        "id": 3,
+        "product": "Оби-нон",
+        "quantity": 1,
+        "total": 65,
+        "status": "confirmed",
+        "date": "25.04.2026 20:48",
+        "delivery_date": "26.04.2026"
+      }
+    ],
+    "subscriptions": [],
+    "joined": "25.04.2026 20:40",
+    "pending_payments": [],
+    "delivery_time_12": "5:00 AM",
+    "delivery_time_24": "05:00",
+    "latitude": null,
+    "longitude": null
+  }
+}
